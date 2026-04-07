@@ -1,0 +1,30 @@
+[project]
+name = "sdn-iot-defense"
+version = "0.1.0"
+description = "Multi-Agent LLM Governance for Safe Two-Timescale RL in SDN-IoT Defense"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "gymnasium>=0.29",
+    "torch>=2.0",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+llm = [
+    "openai>=1.0",
+    "anthropic>=0.20",
+]
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
